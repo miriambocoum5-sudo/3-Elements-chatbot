@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: 3e-chatbot
+    env: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /
+    envVars:
+      - key: CHATBOT_LLM_URL
+        value: ""
+      - key: CHATBOT_LLM_MODEL
+        value: llama3
+      - key: CHATBOT_DISABLE_UI
+        value: "0"

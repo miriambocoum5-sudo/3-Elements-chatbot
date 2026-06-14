@@ -1,0 +1,13 @@
+{
+  "Host": "geek-sincerity-superhero.ngrok-free.dev",
+  "User-Agent": "facebookexternalua",
+  "Content-Length": "541",
+  "Accept": "*/*",
+  "Accept-Encoding": "deflate, gzip",
+  "Content-Type": "application/json",
+  "X-Forwarded-For": "2a03:2880:12ff:42::",
+  "X-Forwarded-Host": "geek-sincerity-superhero.ngrok-free.dev",
+  "X-Forwarded-Proto": "https",
+  "X-Hub-Signature": "sha1=7c267cfa8c4bc45e9e2618d141e75732e5253ac8",
+  "X-Hub-Signature-256": "sha256=0043271c8929d35aa68781227f2bc355dfd40777e3b24595eb5d6bc5da0224b1"
+}
